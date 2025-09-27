@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Part 2 - Responsive Demo</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">MySite</a>
+
+      <nav class="primary" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Responsive design demo — Part 2</h1>
+        <p class="text-muted">Follow the instructions and test on desktop, tablet and mobile.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#">Get Started</a>
+          <a class="btn" href="#">Learn More</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img src="https://picsum.photos/800/500"
+             srcset="https://picsum.photos/480/300 480w, https://picsum.photos/800/500 800w, https://picsum.photos/1200/750 1200w"
+             sizes="(max-width:600px) 100vw, 50vw"
+             alt="Feature illustration">
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Features">
+      <article class="card"><h3>Feature 1</h3><p class="text-muted">Short description.</p></article>
+      <article class="card"><h3>Feature 2</h3><p class="text-muted">Short description.</p></article>
+      <article class="card"><h3>Feature 3</h3><p class="text-muted">Short description.</p></article>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; 2025 Your Name — All rights reserved.</p>
+  </footer>
+</body>
+</html>
